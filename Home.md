@@ -35,11 +35,11 @@ bash 004_A_generate_vcfs.sh
 
 Output files in vcfs folder:
 
-* Vcfs:
+Vcfs:
 * Fully filtered file: *filter_2tags.vcf
 * Filtered only by frequency: *filter_2.vcf
 * Raw file: *cov.vcf
 
-* Pdfs:
+Pdfs:
 * Coverage plot: *coverages.pdf
 * Frequency plot: *frequency.pdf
