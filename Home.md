@@ -1,6 +1,6 @@
 Welcome to the VarCap wiki!
 
-1. Preperation of project
+## Header 21. Preperation of project
 
 Go to the varcap directory and call the 00_setup_project.sh with the absolute path to the raw read file directory
 and the desired absolute path to the output directory (If not existent, it will be created.) Alternatively you can also
