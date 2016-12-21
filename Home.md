@@ -44,4 +44,4 @@ Pdfs:
 * Coverage plot: *coverages.pdf
 * Frequency plot: *frequency.pdf
 
-For detailed information see the [VARCAP README]( VarCap/README_varcap_3.0.txt )
+For detailed information see the [VARCAP README]( https://github.com/ma2o/VarCap/blob/master/README_varcap_3.0.txt)
