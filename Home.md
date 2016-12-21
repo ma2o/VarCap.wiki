@@ -43,3 +43,5 @@ Vcfs:
 Pdfs:
 * Coverage plot: *coverages.pdf
 * Frequency plot: *frequency.pdf
+
+For detailed information see the [VARCAP README](README_varcap_3.0.txt)
